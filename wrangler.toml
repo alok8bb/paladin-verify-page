@@ -1,0 +1,5 @@
+name = "verify-web-app"
+workers_dev = true
+
+
+compatibility_date = "2024-06-22"
